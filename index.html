@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio personal | Isabella Caro</title>
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="inicio">
+        
+        <button class="hamburguesa" id="menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+            <img src="img/Menu.png" alt="" class="icono-hamburguesa">
+        </button>
+
+        <nav class="navegador">
+            <ul class="nav-links" id="nav-links">
+                <li class="links-indivi"><a href="#inicio">Inicio</a></li>
+                <li class="links-indivi"><a href="#presentacion">Presentación</a></li>
+                <li class="links-indivi"><a href="#habilidades">Habilidades</a></li>
+                <li class="links-indivi"><a href="#proyectos">Proyectos</a></li>
+                <li class="links-indivi"><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        
+        
+        
+    </header>
+
+    <section class="seccion-inicio">
+        <div class="contenedor-inicio">
+            <h1 class="nombre">Isabella Caro</h1>
+            
+            <p class="parrafo-inicio">
+                Me encuentro en formación en el SENA, adquiriendo conocimientos en programación, desarrollo web y bases de datos. Me apasiona la tecnología y la posibilidad de crear soluciones digitales que respondan a necesidades reales. A través de mi aprendizaje, busco desarrollar proyectos funcionales, mejorar mis habilidades y descubrir nuevas herramientas que me permitan crecer profesionalmente.
+
+                Disfruto enfrentar desafíos, explorar diferentes alternativas y aprender de cada experiencia. Mi propósito es construir una sólida base en el desarrollo de software y aportar ideas creativas a cada proyecto.
+            </p>
+            
+            <a href="#proyectos" class="boton-inicio">Mis proyectos</a>
+        </div>
+            <img src="img/dev.jpeg" alt="dev" class="imagen">
+
+            
+    </section>
+ 
+     <main>
+        <section id="presentacion" class="sobre-mi">
+            
+        
+            <section>
+                <h2 class="t-sobre-mi">Sobre mí</h2>
+
+                <div class="contenedor-parrafos">
+                    <p class="parrafo-sobre-mi">
+                        Hola, soy Isabella Caro, aprendiz del programa de Análisis y Desarrollo de Software (ADSO) del SENA. Me caracterizo por ser una persona comprometida, curiosa y dedicada a mi formación. Siempre busco aprovechar cada oportunidad para adquirir conocimientos y fortalecer mis capacidades.
+                    </p>
+
+                    <p class="parrafo-sobre-mi-2">
+                        Me interesa el desarrollo web, la programación y las bases de datos. Mi objetivo es fortalecer mis habilidades técnicas y crear soluciones tecnológicas que ayuden a resolver problemas de la vida cotidiana. Disfruto trabajar en proyectos que me permitan poner en práctica lo aprendido, experimentar con nuevas herramientas y encontrar diferentes maneras de mejorar mis resultados.
+                    </p>
+
+                </div>
+                
+            </section>
+        </section>
+
+       
+
+        <section id="habilidades" class="habilidades">
+            
+            <h2 class="titulos">Mis habilidades</h2>
+            
+            <div class="contenedor-habilidades">
+                
+                <div class="bloque-tecnicas">
+                    <h3 class="titulo-tecnicas">Técnicas</h3>
+                        <ul class="section-tecnicas">
+                            <li><img class="iconos" src="img/html-5.png" alt=""><h3>HTML</h3></li>
+                            <li><img class="iconos" src="img/css-3.png" alt=""><h3>CSS</h3></li>
+                            <li><img class="iconos" src="img/js.png" alt=""><h3>JavaScript</h3></li>
+                            <li><img class="iconos" src="img/react.png" alt=""><h3>React</h3></li>
+                            <li><img class="iconos" src="img/piton.png" alt=""><h3>Python</h3></li>
+                            <li><img class="iconos" src="img/servidor-sql.png" alt=""><h3>SQL</h3></li>
+                        </ul>
+                </div>
+
+                <div class="bloque-blandas">
+                    <h3 class="titulo-blandas">Blandas</h3>
+                    <ul class="section-blandas">
+                        <li>Responsabilidad</li>
+                        <li>Disciplina</li>
+                        <li>Adaptabilidad</li>
+                        <li>Autonomía</li>
+                        <li>Perseverancia</li>
+                        <li>Organización</li>
+                        <li>Resolución de problemas</li>
+                        <li>Trabajo en equipo</li>
+                    </ul>
+                </div>
+
+            </div>
+            
+        </section>
+
+        
+
+        <section id="proyectos" class="proyectos">
+            
+                <h2 class="titulos">Proyectos</h2>
+                
+
+            <div class="contenedor-proyectos">
+                <article class="tarjeta-proyecto">
+                    <img
+                        class="img-proyecto"
+                        src="img/mundial.png"
+                        alt="Vista del simulador de Mundial"
+                    >
+
+                    <div class="contenido-proyecto">
+                        <h3>Simulador de Mundial</h3>
+                        <p>
+                            Permite registrar resultados, consultar posiciones y calcular los puntos de los equipos.
+                        </p>
+                        <div class="tecnologias-proyecto">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                        </div>
+        
+                    </div>
+                </article>
+
+                <article class="tarjeta-proyecto">
+                    <img
+                        class="img-proyecto"
+                        src="img/proyecto-contador.png"
+                        alt="Vista de la aplicación contador"
+                    >
+
+                    <div class="contenido-proyecto">
+                        <h3>App de contador</h3>
+                        <p>
+                            Aplicación interactiva para aumentar o disminuir un valor mediante botones.
+                        </p>
+                        <div class="tecnologias-proyecto">
+                            <span>HTML</span>
+                            <span>JavaScript</span>
+                        </div>
+                    
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+       <section id="contacto" class="seccion-contacto">
+
+        
+            <h2 class="titulos">Contacto</h2>
+
+            
+        
+            <section class="contenedor-contacto">
+                
+
+
+                        <ul class="bloque-contacto">
+                            <li><img class="iconos" src="img/gmail.png" alt=""><h3>isacaro@gmail.com</h3></li>
+                            <li><img class="iconos" src="img/telefono.png" alt=""><h3>313 4461352</h3></li>
+                            <li><img class="iconos" src="img/logotipo-de-github.png" alt=""><h3>github.com/Isacaro-hub</h3></li>
+                        </ul>
+                
+
+               
+
+            </section>
+
+       </section>
+
+       
+
+   
+    <script src="script.js"></script>
+
+    <footer class="footer">
+    <p>© 2026 Isabella Caro - Portafolio personal</p>
+</footer>
+
+</body>
+</html>

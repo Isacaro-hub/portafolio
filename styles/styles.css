@@ -1,0 +1,565 @@
+
+:root {
+  /* Variables globales de la paleta de colores. */
+  --color-principal: #f7ecef;
+  --color-secundario: #e6a6b2;
+  --color-contraste: #76545d;
+}
+
+/* Reseteo básico del modelo de cajas. */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 15px;
+}
+
+body {
+  background: var(--color-principal);
+  color: var(--color-contraste);
+  padding: 10px;
+  margin: 0;
+}
+
+/* Encabezado y navegación principal. */
+header {
+  display: flex;
+  flex-flow: row-reverse nowrap;
+  align-items: center;
+  width: 100%;
+  padding: 10px 0;
+}
+
+.navegador {
+  background-color: var(--color-principal);
+  position: fixed;
+  margin-top: 10px;
+}
+
+.nav-links {
+  display: flex;
+  flex-flow: row wrap;
+  list-style: none;
+  gap: 15px;
+  padding-right: 50px;
+}
+
+.nav-links a {
+  font-family: "Mona Sans", sans-serif;
+  text-decoration: none;
+  color: var(--color-contraste);
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.links-indivi {
+  display: flex;
+  align-items: center;
+}
+
+a:hover {
+  color: #562431;
+  transition: transform 0.2s ease;
+}
+
+/* Sección de presentación inicial. */
+.seccion-inicio {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  border-bottom: 4px solid var(--color-secundario);
+}
+
+.contenedor-inicio {
+  position: relative;
+  border-radius: 15px;
+  width: 65%;
+  max-width: 800px;
+  height: 50%;
+  padding: 20px;
+  font-size: 1.2rem;
+  margin: 10px;
+}
+
+.nombre {
+  font-family: "Archivo", sans-serif;
+  font-size: 5rem;
+  margin-right: 5px;
+}
+
+.parrafo-inicio {
+  font-family: "Mona Sans", sans-serif;
+  font-size: 1.2rem;
+  margin: 10px 25px 15px 10px;
+}
+
+.boton-inicio {
+  font-family: "Mona Sans", sans-serif;
+  display: inline-block;
+  background: var(--color-secundario);
+  color: white;
+  text-decoration: none;
+  border-radius: 15px;
+  padding: 8px 40px;
+  transition: 0.3s;
+}
+
+.boton-inicio:hover {
+  color: white;
+  background: #f5bdc6;
+  transform: scale(1.05);
+  transition: transform 0.2s ease;
+}
+
+.imagen {
+  width: 200px;
+  max-width: 25%;
+  height: auto;
+  border: 3px solid var(--color-secundario);
+  border-radius: 40px;
+  justify-content: flex-end;
+}
+
+/* Sección "Sobre mí". */
+.sobre-mi {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  border-bottom: 4px solid var(--color-secundario);
+}
+
+.t-sobre-mi {
+  font-family: "Archivo", sans-serif;
+  font-size: 3rem;
+  margin-left: 30px;
+}
+
+.contenedor-parrafos {
+  font-family: "Mona Sans", sans-serif;
+  position: relative;
+  border-radius: 15px;
+  width: 75%;
+  max-width: 800px;
+  height: 50%;
+  padding: 20px;
+  font-size: 1.2rem;
+  margin: 10px;
+}
+
+.contenedor-parrafos::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../img/fondo.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  z-index: -1;
+}
+
+/* Sección de habilidades técnicas y blandas. */
+.habilidades {
+  width: 100%;
+  height: 100vh;
+  border-bottom: 4px solid var(--color-secundario);
+  padding: 30px 5%;
+}
+
+.contenedor-habilidades {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.bloque-tecnicas,
+.bloque-blandas {
+  flex: 1;
+  min-width: 0;
+}
+
+.titulo-habilidades {
+  font-family: "Archivo", sans-serif;
+  font-size: 2rem;
+  margin-left: 15px;
+}
+
+.titulo-tecnicas {
+  font-family: "Archivo", sans-serif;
+  font-size: 2rem;
+}
+
+.section-tecnicas {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.section-tecnicas li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Mona Sans", Arial, Helvetica, sans-serif;
+}
+
+.titulos {
+  font-family: "Archivo", sans-serif;
+  font-size: 2rem;
+  margin-left: 10px;
+}
+
+.iconos {
+  width: auto;
+  height: 90px;
+  background: #fbe2e6;
+  border-radius: 50%;
+  padding: 20px;
+  object-fit: cover;
+  font-size: 15px;
+  box-shadow: 0 4px 14px rgba(118, 84, 93, 0.08);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.iconos:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(118, 84, 93, 0.14);
+}
+
+.titulo-blandas {
+  font-family: "Archivo", sans-serif;
+  font-size: 2rem;
+}
+
+.section-blandas {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.section-blandas li {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-family: "Mona Sans", sans-serif;
+  font-size: 1.2rem;
+  background: #fbe2e6;
+  border-radius: 15px;
+  padding: 8px 25px;
+  box-shadow: 0 4px 14px rgba(118, 84, 93, 0.08);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.section-blandas li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(118, 84, 93, 0.14);
+}
+
+/* Sección de proyectos y tarjetas de contenido. */
+.proyectos {
+  width: 100%;
+  min-height: 100vh;
+  border-bottom: 4px solid var(--color-secundario);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 30px 5%;
+}
+
+.contenedor-proyectos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.tarjeta-proyecto {
+  border: 3px solid var(--color-secundario);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(118, 84, 93, 0.08);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.tarjeta-proyecto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(118, 84, 93, 0.14);
+}
+
+.img-proyecto {
+  width: 100%;
+  height: 150px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.contenido-proyecto {
+  min-height: 190px;
+  padding: 14px 16px 16px;
+  font-family: "Mona Sans", sans-serif;
+}
+
+.contenido-proyecto h3 {
+  margin: 0 0 8px;
+  font-family: "Archivo", sans-serif;
+  font-size: 1.8rem;
+  color: #76545d;
+}
+
+.contenido-proyecto p {
+  font-size: 1.5rem;
+}
+
+.tecnologias-proyecto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.tecnologias-proyecto span {
+  background: #f7dde3;
+  color: #9b6071;
+  border-radius: 12px;
+  padding: 8px 13px;
+  font-size: 0.8rem;
+}
+
+/* Sección de información de contacto. */
+.seccion-contacto {
+  width: 100%;
+  height: 100vh;
+  border-bottom: 4px solid var(--color-secundario);
+  display: flex;
+  flex-direction: column;
+  padding: 30px 5%;
+}
+
+
+.contenedor-contacto {
+  display: flex;
+  justify-content: start;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.bloque-contacto {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  gap: 25px;
+  margin-bottom: 30px;
+  padding: 0;
+}
+
+.bloque-contacto li {
+  font-family: "Mona Sans", Arial;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bloque-contacto li h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.footer {
+  font-family: "Archivo", sans-serif;
+  font-size: 1rem;
+  margin-left: 30px;
+}
+
+.hamburguesa {
+  display: none;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.icono-hamburguesa {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+/* Diseño adaptable para teléfonos y pantallas pequeñas. */
+@media (max-width: 768px) {
+  .hamburguesa {
+    display: flex;
+    position: fixed;
+    margin-top: 35px;
+  }
+
+  .navegador {
+    position: fixed;
+    top: 55px;
+    right: 10px;
+    z-index: 1000;
+    margin-top: 0;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px 20px;
+    background-color: var(--color-principal);
+    border: 1px solid var(--color-secundario);
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(118, 84, 93, 0.14);
+    display: none;
+  }
+
+  .nav-links.activo {
+    display: flex;
+  }
+
+  .seccion-inicio {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .titulos {
+    font-size: 1.5rem;
+  }
+
+  .contenedor-inicio {
+    width: 100%;
+  }
+
+  .imagen {
+    display: none;
+  }
+
+  .nombre {
+    font-size: 3rem;
+  }
+
+  .parrafo-inicio {
+    font-size: 1rem;
+  }
+
+  .boton-inicio {
+    padding: 4px 30px;
+    font-size: 15px;
+  }
+
+  .sobre-mi {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .contenedor-parrafos {
+    width: 80%;
+  }
+
+  .t-sobre-mi {
+    font-size: 2rem;
+  }
+
+  .parrafo-sobre-mi {
+    font-size: 1rem;
+  }
+
+  .parrafo-sobre-mi-2 {
+    font-size: 1rem;
+    display: none;
+  }
+
+  .habilidades {
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .contenedor-habilidades {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .bloque-tecnicas,
+  .bloque-blandas {
+    width: 100%;
+  }
+
+  .titulo-habilidades {
+    font-size: 2rem;
+  }
+
+  .titulo-tecnicas {
+    font-size: 1.5rem;
+  }
+
+  .titulo-blandas {
+    font-size: 1.5rem;
+  }
+
+  .section-tecnicas {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .iconos {
+    width: 70px;
+    height: auto;
+    font-size: 5px;
+  }
+
+  .section-blandas {
+    gap: 15px;
+  }
+
+  .section-blandas li {
+    padding: 3px 20px;
+    font-size: 1rem;
+  }
+
+  .proyectos {
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .contenedor-proyectos {
+    grid-template-columns: 1fr;
+  }
+
+  .contenido-proyecto h3 {
+    font-size: 1.5rem;
+  }
+
+  .contenido-proyecto p {
+    font-size: 1rem;
+  }
+
+  .img-proyecto {
+    height: 180px;
+  }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 1032px) {
+  .navegador {
+    position: relative;
+  }
+}
